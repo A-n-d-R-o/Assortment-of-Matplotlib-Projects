@@ -82,6 +82,6 @@ Year 2, Semester 1
 </p>
 
 <p align="center">
-  <img src="Year 2 Semester 1/Plots/quantum-potential.png" width="40%"/>
-  <img src="Year 2 Semester 1/Plots/eigenvector-invertible.gif" width="58%"/>
+  <img src="Year 2 Semester 1/Plots/quantum-potential.png" width="35.5%"/>
+  <img src="Year 2 Semester 1/Plots/eigenvector-invertible.gif" width="63.5%"/>
 </p>
