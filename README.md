@@ -82,6 +82,11 @@ Year 2, Semester 1
 </p>
 
 <p align="center">
+  <img src="Year 2 Semester 1/Plots/Lorenz-widget.png" width="49.5%"/>
+  <img src="Year 2 Semester 1/Plots/phasor-signals.gif" width="49.5%"/>
+</p>
+
+<p align="center">
   <img src="Year 2 Semester 1/Plots/quantum-potential.png" width="35.5%"/>
   <img src="Year 2 Semester 1/Plots/eigenvector-invertible.gif" width="63.5%"/>
 </p>
