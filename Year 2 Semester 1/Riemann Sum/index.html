@@ -1,1 +1,77 @@
+<!DOCTYPE html>
 
+<html land="en">
+
+  <head>
+    <title>Riemann Sum</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+
+    <!-- CONTROL PANEL DRAGGABLE WINDOW -->
+    <div class="control-panel" id="control_panel">
+      <div class="panel-header" id="panel_header"> Control Panel</div>
+      <div class="panel-body">
+        <!-- LEFT AND RIGHT CANVAS CO-ORDS -->
+        <div class="controls-layout">
+          <label for="left">x<sub>min</sub> = </label>
+          <input type="text" id="left">
+          <label for="right">x<sub>max</sub> = </label>
+          <input type="text" id="right">
+        </div>
+        <!-- TOP AND BOTTOM CANVAS CO-ORDS -->
+        <div class="controls-layout">
+          <label for="bottom">y<sub>min</sub> = </label>
+          <input type="text" id="bottom">
+          <label for="top">y<sub>max</sub> = </label>
+          <input type="text" id="top">
+        </div>
+        <!-- FUNCTION TO SUM OVER -->
+        <div class="controls-layout function">
+          <label for="expr">f(x) = </label>
+          <input 
+            type="text" 
+            id="expr" 
+            spellcheck="false" 
+           
+          >
+        </div>
+        <!-- UPPER AND LOWER INTEGRATION BOUNDS -->
+        <div class="controls-layout">
+          <label for="lower">Lower = </label>
+          <input type="text" id="lower">
+          <label for="upper">Upper = </label>
+          <input type="text" id="upper">
+        </div>
+        <!-- NUMBER OF STRIPS AND RULE -->
+        <div class="controls-layout">
+          <label for="strips">Strips = </label>
+          <input type="text" id="strips">
+          <label for="rule">Rule = </label>
+          <input type="text" id="rule">
+        </div>
+        <!-- UPDATE BUTTON -->
+        <button class="update-button" id="update_button">
+          Update
+        </button>
+        <!-- CALCULATE AREA -->
+        <div class="controls-layout area">
+          <label for="area">Area = </label>
+          <span id="area">0</span>
+        </div>
+      </div>
+    </div>
+
+    <canvas width="1000" height="1000" id="canvas"></canvas>
+
+    <script src="scripts/plot.js"></script>
+    <script src="scripts/riemann-sum.js"></script>
+    <script src="scripts/extra.js"></script>
+    <script src="scripts/interactivity.js"></script>
+    <script src="scripts/input.js"></script>
+    <script src="scripts/main.js"></script>
+
+  </body>
+
+</html>
