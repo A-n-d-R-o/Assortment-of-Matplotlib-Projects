@@ -1,5 +1,5 @@
-# Assortment of Matplotlib Projects
-A collection of Matplotlib and other Python projects produced throughout my time as an undergraduate physics student.
+# Collection of Science Visualisations
+An assortment of physics and maths visualisations and other projects made throughout undergrad. Written mainly in Python with Matplotlib.
 
 ---
 
